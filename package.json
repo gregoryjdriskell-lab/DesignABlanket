@@ -1,0 +1,15 @@
+{
+  "name": "blanket-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Print-ready woven cotton blanket artwork studio (2732 x 2050 px)",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

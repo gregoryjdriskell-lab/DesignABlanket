@@ -1,0 +1,5 @@
+node_modules
+client/dist
+server/output/*
+!server/output/.gitkeep
+.env
